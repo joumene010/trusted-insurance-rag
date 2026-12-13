@@ -1,5 +1,8 @@
 # Trusted insurance RAG
 
+[![ci](https://github.com/joumene010/trusted-insurance-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/joumene010/trusted-insurance-rag/actions/workflows/ci.yml)
+![python](https://img.shields.io/badge/python-3.11%2B-blue) ![license](https://img.shields.io/badge/license-MIT-green)
+
 An insurance policy assistant designed for **trusted AI**. It answers questions about
 home and car insurance contracts, with the source of every sentence. It says *"I don't
 know"* when the contracts don't cover the question. Personal data, prompt injection,
