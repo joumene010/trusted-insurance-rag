@@ -1,0 +1,30 @@
+[project]
+name = "trusted-insurance-rag"
+version = "1.0.0"
+description = "Insurance policy assistant built for trusted AI: grounded answers, abstention, PII masking, injection guards, audit trail and an eval gate."
+authors = [{ name = "Joumene Ben Said" }]
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=1.3,<2",
+    "scikit-learn>=1.9,<2",
+    "numpy>=2.5,<3",
+    "httpx>=0.29,<1",
+    "fastapi>=0.168,<1",
+    "pydantic>=2.13,<3",
+    "uvicorn>=0.54,<1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=9.1,<10"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
